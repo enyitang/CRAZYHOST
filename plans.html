@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Plans | CrazySpiderHosting</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>CloudNova</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="plans.html">Plans</a>
+     <a href="features.html">Features</a>
+     <a href ="about.html">About Us</a>
+     <a href ="contact.html">Contact</a>
+    <a href="login.html">Login</a>
+    <a href="signup.html" class="btn">Get Started</a>
+  </nav>
+</header>
+
+<section class="container active">
+  <h2>Choose Your Plan</h2>
+
+  <!-- Pricing Toggle -->
+  <div class="pricing-toggle">
+    <span class="active">Monthly</span>
+    <label class="switch">
+      <input type="checkbox" onchange="togglePricing()">
+      <span class="slider"></span>
+    </label>
+    <span>Yearly</span>
+  </div>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Starter</h3>
+      <h4 class="price" data-monthly="5" data-yearly="48">$5</h4>
+      <a href="signup.html" class="btn">Get Started</a>
+    </div>
+
+    <div class="card popular">
+      <h3>Business</h3>
+      <h4 class="price" data-monthly="15" data-yearly="144">$15</h4>
+      <a href="signup.html" class="btn">Get Started</a>
+    </div>
+    <div class="card popular">
+      <h3>Enteprise</h3>
+      <h4 class="price" data-monthly="15" data-yearly="144">$20</h4>
+      <a href="signup.html" class="btn">Get Started</a>
+  </div>
+</section>
+
+<script src="auth.js"></script>
+</body>
+</html>
